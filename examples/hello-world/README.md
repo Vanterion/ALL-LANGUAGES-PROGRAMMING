@@ -264,7 +264,6 @@ Docker ใช้ไฟล์นี้เป็นแนวทางสร้า�
 
 ### Solidity — ตัวอย่างสัญญาอัจฉริยะ
 ```solidity
-// SPDX-License-Identifier: MIT
 pragma solidity ^0.8.20;
 contract Hello {
     function message() public pure returns (string memory) {
